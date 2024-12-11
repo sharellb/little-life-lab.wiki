@@ -3,10 +3,22 @@
 
 # History
 - Online Sources
-Wikipedia
-- 
-Britannica: 
+[Wikipedia ](https://en.wikipedia.org/wiki/Granola)
+- Consists of rolled oats, nuts, seeds, honey, or other sweeteners such as brown sugar
+- Granola is often eaten in combination with yogurt, honey, fresh fruit, milk or other forms of cereal
+- Muesli is similar to granola, except that it is traditionally neither sweetened nor baked
+- Taken when hiking, granola bars, packed lunch
 - "Credited to James Caleb Jackson"
+- 1863 in Dansville, New York Dr. James Caleb Jackson - was an abolitionist!
+- Owned a spa, water cure
+- Our Home on the Hillside
+- Granula was the first manufactored breakfast cereal - https://en.wikipedia.org/wiki/Granula
+- Lightly processed whole grain
+- what is the common oat: https://en.wikipedia.org/wiki/Oat
+- Groat, oat, 
+- Folk songs, oats peas benas and barley folk song, sung by James Turner Barney 1992
+- Woodstock - 1969 - food scarcity - 
+- Quaker Oats : https://en.wikipedia.org/wiki/Quaker_Oats_Company - 1888 - American Cereal Company
 
 
 ## Questions
