@@ -3,6 +3,10 @@ Sharell Bryant's Final Project documentation for BioDesigning the Future of Food
 ## Subtitle Recipe 1: 7-ingredient Granola (Roasted Chia Seed and Oats)
 Prepared for our last class Dec 11 2024
 
+# Links
+- [Presentation Slides](https://docs.google.com/presentation/d/1L6gPk9CAherIIPalOK16MUnbHnqKCvUO92dgtmmcwc8/edit#slide=id.g31e068eb43b_0_1154)
+
+
 # Assignment Checklist
 - [] Post your final project documentation to your blog/website
 - [] Share the blog link with the instructor
@@ -10,29 +14,11 @@ Prepared for our last class Dec 11 2024
 
 Checklist in preparation for the final project review:
 - [ ] Prototype: A physical or digital prototype of your project
-- Physical recipe card
-- Digital Mockups
-- Initial Video Script
-- Initial blog
-Final illustration(s): Create an illustration that describes the project
-- Illustrations
-- Branding
-- Look and feel
-- Comic?
-
-Research References: Your research (paper, books, website) references or record of a conversation with an expert
-- Collect references
-- Books
-- Events
-- Podcasts 
-- Online 
-
-Project Name:
-Project Description:
-Presentation: 
-Written Description: Your project name along with your project description
-Presentation
-
+- [ ] Final illustration(s): Create an illustration that describes the project
+- [ ] Research References: Your research (paper, books, website) references or record of a conversation with an expert
+- [ ] Project Name:
+- [ ] Project Description:
+- [ ] Presentation: [Google Slides](https://docs.google.com/presentation/d/1L6gPk9CAherIIPalOK16MUnbHnqKCvUO92dgtmmcwc8/edit#slide=id.g31e068eb43b_0_1154)
 
 
 ## References
@@ -42,8 +28,4 @@ Presentation
 
 
 ## Tools and Software
-- Presentation adapted from Family Recipe and Idea collection and moodboard templates on [Google Slides](https://docs.google.com/presentation/u/0/)
-
-
-# Process
-- Choose a font
+- Presentation adapted from Moodboard templates on [Google Slides](https://docs.google.com/presentation/u/0/)
