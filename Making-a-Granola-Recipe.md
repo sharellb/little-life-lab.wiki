@@ -20,6 +20,10 @@
 - Woodstock - 1969 - food scarcity - 
 - Quaker Oats : https://en.wikipedia.org/wiki/Quaker_Oats_Company - 1888 - American Cereal Company
 - Named after values of Quakers, applied for the first trademark of cereal "a figure of a man in 'Quaker garb'.
+https://contact.pepsico.com/quaker/article/who-is-the-man-on-the-quaker-oats-box-is-it-william-penn
+- The "Quaker man" is not an actual person. His image is that of a man dressed in the Quaker garb, chosen because the Quaker faith projected the values of honesty, integrity, purity and strength.
+
+
 
 
 ## Questions
@@ -27,3 +31,4 @@
 - What's my relation to it?
 - Are there things about my history that connect me to making this?
 - If I could make my own granola what would it taste like and be called
+- A company owns the word...Quaker? and neither were Quakers...but they respected the Quaker faith...hmmm...
