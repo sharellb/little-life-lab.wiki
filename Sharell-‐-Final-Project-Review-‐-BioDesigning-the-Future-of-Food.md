@@ -3,6 +3,10 @@ Sharell Bryant's Final Project documentation for BioDesigning the Future of Food
 ## Subtitle Recipe 1: 7-ingredient Granola (Roasted Chia Seed and Oats)
 Prepared for our last class Dec 11 2024
 
+
+little life lab is a creative lab notebook by Sharell Bryant recording experiments in biodesigning a life based on the question "What if healing looks like creation versus consumption?" for BioDesigning the Future of Food at ITP Fall 24, taught by Nikita Huggins
+
+
 # Links
 - [Presentation Slides](https://docs.google.com/presentation/d/1L6gPk9CAherIIPalOK16MUnbHnqKCvUO92dgtmmcwc8/edit#slide=id.g31e068eb43b_0_1154)
 
@@ -29,3 +33,4 @@ Checklist in preparation for the final project review:
 
 ## Tools and Software
 - Presentation adapted from Moodboard templates on [Google Slides](https://docs.google.com/presentation/u/0/)
+- [myBib](https://www.mybib.com/) for bibliography
