@@ -19,6 +19,7 @@
 - Folk songs, oats peas benas and barley folk song, sung by James Turner Barney 1992
 - Woodstock - 1969 - food scarcity - 
 - Quaker Oats : https://en.wikipedia.org/wiki/Quaker_Oats_Company - 1888 - American Cereal Company
+- Named after values of Quakers, applied for the first trademark of cereal "a figure of a man in 'Quaker garb'.
 
 
 ## Questions
