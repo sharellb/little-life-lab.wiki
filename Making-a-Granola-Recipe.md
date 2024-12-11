@@ -1,5 +1,52 @@
 # Making a Granola Recipe
 
+- Recipes
+- https://www.bobsredmill.com/recipes/how-to-make/chocolate-peanut-butter-granola
+
+Ingredients
+
+- Oats
+- Salt
+- Sugar
+- Honey
+- Oil (what type of oil)
+- Cinnamon
+- Nutmeg
+
+Ingredient Sources:
+- Ingredient 
+- Source
+- Amount
+
+
+- 3 Cups of oats https://www.bobsredmill.com/organic-regular-rolled-oats.html
+- 1/4 cup cocoa powder
+- 1/2 tsp salt
+- 1/4 cup brown sugar
+1/4 cup honey
+
+
+
+Instructions
+
+- Prep & Preheat
+- Turn oven on to 325 degrees F (what's the celcius? or another way of describing)
+- Add cocoa powder and salt to oats
+Servings
+Prep Time 
+Cook Time
+Tips
+Storage
+
+
+
+
+- Bob's Red Mill: Organic Old Fashioned Rolled Oats Whole Grain: https://www.bobsredmill.com/organic-regular-rolled-oats.html
+> Employee-owned company 
+> non gmo project verified
+> USDA organic
+> Certified Organic by QAI
+
 
 # History
 - Online Sources
